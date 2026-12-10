@@ -1,0 +1,14 @@
+@import "../core/variables.scss";
+
+.icon {
+  color: $color-icon;
+  user-select: none;
+
+  &:hover {
+    cursor: pointer;
+  }
+
+  &.disabled {
+    color: $color-text-disabled;
+  }
+}

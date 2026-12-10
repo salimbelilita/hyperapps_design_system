@@ -1,0 +1,3 @@
+<div *ngIf="visible" class="label" [ngClass]="{ 'disabled': disabled }">
+  <ng-content></ng-content>{{required ? "*" : ""}}
+</div>

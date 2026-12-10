@@ -1,0 +1,12 @@
+@import "../core/variables.scss";
+
+.label {
+  color: $color-label;
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.disabled {
+  color: $color-text-disabled;
+  user-select: none;
+}

@@ -1,0 +1,9 @@
+<button
+  class="button"
+  [ngClass]="type"
+  [class.rounded]="rounded"
+  [ngStyle]="{width: width}"
+  [disabled]="disabled"
+>
+  <ng-content></ng-content>
+</button>

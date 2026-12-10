@@ -1,0 +1,9 @@
+@import "../core/variables.scss";
+
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: $border-radius-circle;
+}

@@ -1,0 +1,47 @@
+{
+  "name": "ngx-lite-ui",
+  "author": "belahd",
+  "version": "1.4.5",
+  "peerDependencies": {
+    "@angular/common": "~14.2.0",
+    "@angular/core": "~14.2.0"
+  },
+  "dependencies": {
+    "tslib": "^2.4.0"
+  },
+  "keywords": [
+    "ngx",
+    "component",
+    "angular",
+    "lite",
+    "light",
+    "lightweight",
+    "text-field",
+    "label",
+    "card",
+    "grid",
+    "scheduler",
+    "popup",
+    "progressbar",
+    "switch",
+    "Tabstrip",
+    "Tab",
+    "Menu",
+    "Bubble",
+    "Icon",
+    "Avatar",
+    "Dropdown",
+    "ListView",
+    "Checkbox",
+    "Radio button",
+    "Date picker",
+    "Toast",
+    "Loading state"
+  ],
+  "homepage": "https://github.com/belahd/playground",
+  "repository": {
+    "type": "git",
+    "url": "https://gitlab.com/belahd/ngx-lite-ui"
+  },
+  "license": "MIT"
+}
